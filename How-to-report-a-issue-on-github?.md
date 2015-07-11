@@ -10,3 +10,5 @@ To report a issue on Github following conditions must be followed:
 8. Your website link (if possible)
 
 If new ticket didn't includes the required information , it will be closed.
+
+**[NOTE: The conditions above only applied to non-core team members]**
