@@ -19,4 +19,7 @@ To report a issue on Github following conditions must be followed:
    *  On the latest version of Ossn
    *  With all third-party components disabled
 
+* Tickets with support requests will be closed.
+* We cannot make any guarantees as to when your ticket will be resolved.
+
 **[NOTE: The conditions above only applied to non-core team members]**
