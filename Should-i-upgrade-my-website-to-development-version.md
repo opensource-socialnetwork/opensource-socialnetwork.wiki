@@ -4,7 +4,7 @@ No, development versions are not for production use. If you want to test a devel
 
 1. A upgrade documents are available.
 2. A stable release is available.
-3. It recommended by us.
+3. It is recommended by us.
 
 ### What if i upgrade my production website to non-recommended version?
 
