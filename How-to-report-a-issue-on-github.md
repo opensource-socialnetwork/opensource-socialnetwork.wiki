@@ -18,7 +18,6 @@ To report a issue on Github following conditions must be followed:
 *  Verify the problem is reproducible
    *  On the latest version of Ossn
    *  With all third-party components disabled
-
 * Tickets with support requests will be closed.
 * Tickets with future requests will be closed.
 * We cannot make any guarantees as to when your ticket will be resolved.
