@@ -22,4 +22,8 @@ To report a issue on Github following conditions must be followed:
 * Tickets with feature requests will be closed.
 * We cannot make any guarantees as to when your ticket will be resolved.
 
+### After submitting a bug report ###
+* Wait until core team reply you.
+* Do what core-team says, don't argue with core team.
+
 **[NOTE: The conditions above only applied to non-core team members]**
