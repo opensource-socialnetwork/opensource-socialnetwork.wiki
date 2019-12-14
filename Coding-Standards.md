@@ -1,5 +1,5 @@
 # Welcome to Coding Standards for Open Source Social Network (OSSN)
-We don't believe in complex coding standards. There are alot of coding standards such a PSRx, Wordpress, FulePHP CakePHP etc. We tried looked each of them and taken piece from each to create a simple standard for OSSN.
+We don't believe in complex coding standards. There are alot of coding standards such a PSRx, Wordpress, FulePHP, CakePHP etc. We tried looked each of them and taken piece from each to create a simple standard for OSSN.
 
 ## 1.0 OSSN PHP CODING STANDARD
 1. Use Tabs instead of spaces.
@@ -11,8 +11,11 @@ We don't believe in complex coding standards. There are alot of coding standards
 7. Space between operators (logic, logical , bitwise, math. etc).
 8. Namespaces Usage.
 9. No space in start of any PHP file.
+10. 
 
 ### 1.2 Use 1TBS (1 true brace) indentation style.
+Tabs are more reliable than spaces. Make sure to align the assignments of variables.
+
     if(true){
 
     }
@@ -20,13 +23,17 @@ We don't believe in complex coding standards. There are alot of coding standards
 
     }
 
+    //variables assignments
+    $abc              = 1;
+    $somelongvariable = 3;
+    $othervariable    = 4;
 
 ### 1.3 First letter of class should be capital 
     class Abc  {
 
     }
 ### 1.5 Align array elements on newline
-You may use any array deceleration method but array() is preferred to be used.
+You may use any array deceleration method but array() syntax is preferred to be used.
 
     $array = array(
        'abc',
