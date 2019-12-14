@@ -11,7 +11,7 @@ We don't believe in complex coding standards. There are alot of coding standards
 7. Space between operators (logic, logical , bitwise, math. etc).
 8. Namespaces Usage.
 9. No space in start of any PHP file.
-10. 
+10. Use of $_GET, $_POST global variables.
 
 ### 1.2 Use 1TBS (1 true brace) indentation style.
 Tabs are more reliable than spaces. Make sure to align the assignments of variables.
@@ -59,3 +59,9 @@ If you have to many classes and you think you would mess up or the others with y
 
 ### 1.9 No space in start of any PHP file.
 Make sure you don't have any special character or space in start of any PHP file. 
+
+### 1.1. Use of $_GET, $_POST global variables.
+Don't use these directly when writing components. Use the input() function.
+     
+      $abc = $_GET['key']; //don't use this
+      $abc = input('key'); //use this.
