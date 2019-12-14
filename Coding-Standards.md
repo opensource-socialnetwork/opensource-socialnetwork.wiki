@@ -60,7 +60,7 @@ If you have to many classes and you think you would mess up or the others with y
 ### 1.9 No space in start of any PHP file.
 Make sure you don't have any special character or space in start of any PHP file. 
 
-### 1.1. Use of $_GET, $_POST global variables.
+### 1.10. Use of $_GET, $_POST global variables.
 Don't use these directly when writing components. Use the input() function.
      
       $abc = $_GET['key']; //don't use this
