@@ -2,7 +2,7 @@
 
 To report a issue on Github following conditions must be followed:
 
-* Ossn version
+* Ossn version (version, paid/free)
 * PHP version
 * Error message
 * Error Log
