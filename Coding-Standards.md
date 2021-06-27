@@ -3,7 +3,7 @@ We don't believe in complex coding standards. There are alot of coding standards
 
 ## 1.0 OSSN PHP CODING STANDARD
 1. Use Tabs instead of spaces.
-2. Use 1TBS (1 true brace) indentation style.
+2. Use 1TBS (1 true brace) indentation style for Libraries. Use 2TBS for classes if possible otherwise 1TBS as you wish.
 3. First letter of class should be capital.
 4. Do not use closing php tags in end of any file.
 5. Align array elements on newline
