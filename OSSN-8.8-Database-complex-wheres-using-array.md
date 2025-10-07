@@ -130,7 +130,43 @@ $wheres = array(
     ),
 );
 ```
+# Another example that can be written two ways
 
+1. Using simple separator 
+```
+$wheres = array(
+    // Condition 1: Use separator to force the OR link
+    array(
+        'name'       => 'a.message_to',
+        'comparator' => '=',
+        'value'      => $guid,
+        'separator'  => 'OR', // <-- Overrides the default AND
+    ),
+    // Condition 2: Linked by the previous OR
+    array(
+        'name'       => 'a.message_from',
+        'comparator' => '=',
+        'value'      => $guid,
+    ),
+);
+```
+2. Using group connector
+
+```
+$wheres = array(
+    // Outer Group: Uses 'OR' to join the two conditions
+    array(
+        'connector' => 'OR', // <-- Explicitly sets the internal glue to OR
+        'group'     => array(
+            // Condition 1: a.message_to = $guid
+            array('name' => 'a.message_to', 'comparator' => '=', 'value' => $guid),
+            
+            // Condition 2: a.message_from = $guid
+            array('name' => 'a.message_from', 'comparator' => '=', 'value' => $guid),
+        ),
+    ),
+);
+```
 # Linkage Rules Summary
 
 We essentially defined the **internal** versus **external** linkage rules:
