@@ -131,6 +131,38 @@ $wheres = array(
     ]),
 );
 ```
+### Another example
+
+Database 
+
+```
+SELECT * FROM test  WHERE (a=1  AND  c = ?  AND  ((b = ?  AND  b != ?)  OR  (c = ?  AND  c != ?)))   
+```
+
+Code
+
+```
+$db      = new OssnDatabase();
+$result  = $db->select(array(
+		'from'   => 'testa',
+		'wheres' => array(
+				'a=1', //static a=1
+				OssnDatabase::wheres('c', '=', 3),
+				OssnDatabase::wheresGroup('OR', array(
+					OssnDatabase::wheresGroup('AND', array(
+							OssnDatabase::wheres('b', '=', 2),
+							OssnDatabase::wheres('b', '!=', 3)
+														  
+					)),
+					OssnDatabase::wheresGroup('AND', array(
+							OssnDatabase::wheres('c', '=', 2),
+							OssnDatabase::wheres('c', '!=', 3)
+					)),					
+				)),
+		),
+));
+```
+
 
 ### Explanation:
 
